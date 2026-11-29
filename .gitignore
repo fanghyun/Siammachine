@@ -1,16 +1,17 @@
-# Dependencies
-/node_modules
-/.pnp
+# Dependencies (root & all subfolders: mockup, Frontend, Backend)
+node_modules/
+.pnp
 .pnp.js
 .yarn/install-state.gz
 
-# Next.js build output
-/.next/
-/out/
-/build
+# Next.js / Node.js build outputs
+.next/
+out/
+build/
+dist/
 
 # Production & testing
-/coverage
+coverage/
 
 # Misc & OS files
 .DS_Store
@@ -33,6 +34,14 @@ pnpm-debug.log*
 # TypeScript
 *.tsbuildinfo
 next-env.d.ts
+
+# Python / FastAPI Backend
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite3
 
 # Editor directories and files
 .idea/
